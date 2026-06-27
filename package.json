@@ -1,0 +1,16 @@
+{
+  "name": "codealpha-ecommerce",
+  "version": "1.0.0",
+  "description": "Simple E-commerce Store - CodeAlpha Full Stack Development Internship Task 1",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2"
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 2499,
+    "image": "https://placehold.co/300x300?text=Headphones",
+    "description": "Over-ear wireless headphones with noise cancellation and 20-hour battery life.",
+    "stock": 25
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 3999,
+    "image": "https://placehold.co/300x300?text=Smart+Watch",
+    "description": "Fitness tracking smart watch with heart-rate monitor and AMOLED display.",
+    "stock": 15
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth Speaker",
+    "price": 1599,
+    "image": "https://placehold.co/300x300?text=Speaker",
+    "description": "Portable waterproof Bluetooth speaker with deep bass and 12-hour playback.",
+    "stock": 30
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "price": 2899,
+    "image": "https://placehold.co/300x300?text=Keyboard",
+    "description": "RGB backlit mechanical keyboard with blue switches for a satisfying typing feel.",
+    "stock": 20
+  },
+  {
+    "id": 5,
+    "name": "Laptop Backpack",
+    "price": 1299,
+    "image": "https://placehold.co/300x300?text=Backpack",
+    "description": "Water-resistant laptop backpack with USB charging port, fits up to 15.6 inch laptops.",
+    "stock": 40
+  },
+  {
+    "id": 6,
+    "name": "Wireless Mouse",
+    "price": 799,
+    "image": "https://placehold.co/300x300?text=Mouse",
+    "description": "Ergonomic wireless mouse with adjustable DPI and silent clicks.",
+    "stock": 50
+  }
+]
